@@ -27,13 +27,13 @@
     "chunk-24.json",
     "chunk-25.json"
   ],
-  "totalPosts": 5172,
+  "totalPosts": 5179,
   "postsPerChunk": 200,
   "chunkDetails": [
     {
       "filename": "chunk-0.json",
       "postCount": 200,
-      "sizeMB": 25.16
+      "sizeMB": 25.85
     },
     {
       "filename": "chunk-1.json",
@@ -43,122 +43,122 @@
     {
       "filename": "chunk-2.json",
       "postCount": 200,
-      "sizeMB": 16.16
+      "sizeMB": 16.62
     },
     {
       "filename": "chunk-3.json",
       "postCount": 200,
-      "sizeMB": 16.88
+      "sizeMB": 16.86
     },
     {
       "filename": "chunk-4.json",
       "postCount": 200,
-      "sizeMB": 18.73
+      "sizeMB": 18.77
     },
     {
       "filename": "chunk-5.json",
       "postCount": 200,
-      "sizeMB": 17.16
+      "sizeMB": 17.1
     },
     {
       "filename": "chunk-6.json",
       "postCount": 200,
-      "sizeMB": 18
+      "sizeMB": 18.28
     },
     {
       "filename": "chunk-7.json",
       "postCount": 200,
-      "sizeMB": 22.62
+      "sizeMB": 22.31
     },
     {
       "filename": "chunk-8.json",
       "postCount": 200,
-      "sizeMB": 24.51
+      "sizeMB": 25.24
     },
     {
       "filename": "chunk-9.json",
       "postCount": 200,
-      "sizeMB": 20.63
+      "sizeMB": 21.68
     },
     {
       "filename": "chunk-10.json",
       "postCount": 200,
-      "sizeMB": 27.78
+      "sizeMB": 26.69
     },
     {
       "filename": "chunk-11.json",
       "postCount": 200,
-      "sizeMB": 25.57
+      "sizeMB": 25.84
     },
     {
       "filename": "chunk-12.json",
       "postCount": 200,
-      "sizeMB": 26.87
+      "sizeMB": 26.67
     },
     {
       "filename": "chunk-13.json",
       "postCount": 200,
-      "sizeMB": 26.13
+      "sizeMB": 26.9
     },
     {
       "filename": "chunk-14.json",
       "postCount": 200,
-      "sizeMB": 22.5
+      "sizeMB": 22.54
     },
     {
       "filename": "chunk-15.json",
       "postCount": 200,
-      "sizeMB": 25.97
+      "sizeMB": 26.02
     },
     {
       "filename": "chunk-16.json",
       "postCount": 200,
-      "sizeMB": 25.3
+      "sizeMB": 25.1
     },
     {
       "filename": "chunk-17.json",
       "postCount": 200,
-      "sizeMB": 24.21
+      "sizeMB": 24.59
     },
     {
       "filename": "chunk-18.json",
       "postCount": 200,
-      "sizeMB": 25.97
+      "sizeMB": 26.64
     },
     {
       "filename": "chunk-19.json",
       "postCount": 200,
-      "sizeMB": 24.49
+      "sizeMB": 24.12
     },
     {
       "filename": "chunk-20.json",
       "postCount": 200,
-      "sizeMB": 25.43
+      "sizeMB": 25.82
     },
     {
       "filename": "chunk-21.json",
       "postCount": 200,
-      "sizeMB": 25.97
+      "sizeMB": 25.41
     },
     {
       "filename": "chunk-22.json",
       "postCount": 200,
-      "sizeMB": 23.9
+      "sizeMB": 24.43
     },
     {
       "filename": "chunk-23.json",
       "postCount": 200,
-      "sizeMB": 20.39
+      "sizeMB": 21.21
     },
     {
       "filename": "chunk-24.json",
       "postCount": 200,
-      "sizeMB": 19.31
+      "sizeMB": 19.15
     },
     {
       "filename": "chunk-25.json",
-      "postCount": 172,
-      "sizeMB": 15.62
+      "postCount": 179,
+      "sizeMB": 16.42
     }
   ]
 }
