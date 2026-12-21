@@ -1244,6 +1244,65 @@
     }
   },
   {
+    "id": 3232,
+    "name": "Joshua D'souza",
+    "url": "",
+    "description": "Enjoys games, '90s hip-hop, and all things tech. Loves exploring the ever-evolving world of laptops and food. Always ready to lend a hand with anything that sparks his interest. Also enjoys capturing memories through various lenses. Previously worked at YtechB and PiunikaWeb as an author and researcher.",
+    "link": "https://dev.igeeksblog.com/author/joshua-dsouza/",
+    "slug": "joshua-dsouza",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/b68b25b59c62aaee2f204835452826c9c2fd05348d300cb8b6aa4ce8fa8e829d?s=24&r=g",
+      "48": "https://secure.gravatar.com/avatar/b68b25b59c62aaee2f204835452826c9c2fd05348d300cb8b6aa4ce8fa8e829d?s=48&r=g",
+      "96": "https://secure.gravatar.com/avatar/b68b25b59c62aaee2f204835452826c9c2fd05348d300cb8b6aa4ce8fa8e829d?s=96&r=g"
+    },
+    "meta": [],
+    "aioseo_head_json": {
+      "job_title": "",
+      "employer": "",
+      "knows_about": [],
+      "author_excerpt": "",
+      "author_bio": "",
+      "alumni_of": [],
+      "awards": [],
+      "spoken_languages": [],
+      "author_image": "",
+      "author_bio_url": "",
+      "social_profiles": {
+        "twitterUrl": "",
+        "facebookUrl": "",
+        "linkedinUrl": "",
+        "instagramUrl": "",
+        "youtubeUrl": "",
+        "pinterestUrl": "",
+        "tiktokUrl": "",
+        "blueskyUrl": "",
+        "threadsUrl": "",
+        "tumblrUrl": "",
+        "soundCloudUrl": "",
+        "wikipediaUrl": "",
+        "myspaceUrl": "",
+        "wordpressUrl": ""
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://dev.igeeksblog.com/wp-json/wp/v2/users/3232",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dev.igeeksblog.com/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
     "id": 111,
     "name": "Keval",
     "url": "",
